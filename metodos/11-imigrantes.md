@@ -438,6 +438,29 @@ Testado em 28/12/2026 no FamilySearch, com dois casais de duas províncias do V�
 
 **Veio casado de pouco?** Na lista da Hospedaria, a mulher do filho pode estar anotada como nora do chefe da família. O casal pode ter casado pouco antes de embarcar. Procure no comune, nas semanas e nos meses antes da chegada: o casamento traz os pais dos dois. Exemplo inventado: a família de Bento Jatobá chega em julho, com a nora, e o casamento está no comune em junho. *Engana* porque eles podem ter casado anos antes. Testado em um caso só, com cerca de um mês entre o casamento e a chegada. Dica de [Takasss](https://github.com/Takasss), na issue [400](https://github.com/jotage0410/genealogia-brasil/issues/400).
 
+### Itália: o filho nasceu antes do casamento civil dos pais
+Serve quando o nascimento não aparece com o sobrenome do pai. De 1866 em diante, a lei italiana só reconhecia o casamento civil. O filho de quem tinha casado só na igreja era registrado como ilegítimo, e isso muda o sobrenome a procurar.
+
+1. **Veja se era comum na região.** O [relatório italiano de 1894](https://ebiblio.istat.it/digibib/Demografia/Movimentostatocivile/TO00191232Mov_stat_civ_1894.pdf) traz os nascidos ilegítimos por província (Tavola I). Naquele ano eram quase 7 em cada 100 no país, com números altos na Romanha, em Roma e em Perúgia e baixos na Lombardia. Para outro ano, troque o número no fim do endereço. Leia na imagem, porque o texto automático do PDF erra.
+2. **Procure por mais de um sobrenome.** O registro só podia nomear o pai ou a mãe que se declarasse ([Código Civil de 1865](https://it.wikisource.org/wiki/Codice_civile_(1865)/Libro_I/Titolo_XII), art. 376):
+
+| Quem se declarou | O que tentar primeiro |
+|---|---|
+| O pai, sozinho ou com a mãe | O sobrenome do pai |
+| Só a mãe | O sobrenome da mãe |
+| Nenhum dos dois (*genitori ignoti*) | O nome e a data, porque o sobrenome pode ser inventado |
+
+3. **Leia a margem do nascimento.** O reconhecimento feito depois era anotado ali (art. 382).
+4. **Peça o casamento em cópia integral** (*copia integrale*), não o extrato. Os pais podiam reconhecer o filho ao casar, e isso ficava escrito dentro do ato ([Regio Decreto 2602 de 1865, art. 100](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1865-11-15;2602~art100!vig=1900-01-01)). O extrato pode não contar.
+5. **Peça também os atos transcritos no livro de nascimentos.** Ali entravam os reconhecimentos e as entregas a asilos ([art. 53](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1865-11-15;2602~art53!vig=1900-01-01)).
+6. **Procure o batismo.** Se os pais já eram casados na igreja, o padre pode ter anotado os dois.
+
+**Para ler a lei antiga** no Normattiva, junte `!vig=1900-01-01` ao fim do endereço do artigo, como acima. Sem isso, a página só diz que a norma foi revogada.
+
+Exemplo inventado: Bento Jatobá e Rosa Curió casaram no civil em 1895, e a filha é de 1893. Procure a menina como Jatobá e como Curió, e peça a cópia integral do casamento.
+
+*Engana* a idade: o filho pode ter nascido depois do casamento, então confira em mais de um papel. E extrato sem filhos não prova que não houve reconhecimento. Lido em 29/12/2026: os artigos e o relatório de 1894. **Ainda não achamos um nascimento por este caminho**, e o passo 6 é dedução. Dica de [Avila237](https://github.com/Avila237).
+
 ### Itália: Vicenza, quando só há índice decenal, *allegati* e listas militares
 Serve quando o comune da província de Vicenza (Vêneto) não tem os livros principais de 1871 a 1900 no [Portale Antenati](https://antenati.cultura.gov.it). Em várias comunas desse fundo (*Archivio di Stato di Vicenza*, *Stato civile italiano*, a partir de setembro de 1871), estão publicados apenas os *indici decennali* (1871 a 1901), alguns anos soltos depois de 1900 e os volumes de anexos (*Nati, allegati*, *Matrimoni, allegati* e *Morti, allegati*).
 
