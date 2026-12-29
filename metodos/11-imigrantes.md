@@ -73,6 +73,28 @@ Exemplo inventado: Rita aparece como "Curió" no casamento e "Corió" no batismo
 
 A [certidão de naturalização](https://www.gov.br/pt-br/servicos/obter-certidao-positiva-de-naturalizacao), positiva ou negativa, é do Ministério da Justiça e é grátis.
 
+### Navio: achar a lista do porto do Rio pela data, de 1895 a 1898
+Serve quando a busca por nome não acha o navio, mas você sabe mais ou menos o dia em que a família entrou no estado. Quem ia para o Sul podia chegar ao Rio e seguir em um vapor da costa. O livro do estado dá esse vapor, e não o navio da Europa.
+
+1. **Ache o dia da entrada no estado.** No Rio Grande do Sul, ele está nos livros de registro de imigrantes. Anote os nomes, as idades e o vapor.
+2. **Abra as listas do Arquivo Nacional pelo número.** Cada navio é um PDF, sem login. Troque as duas vezes o número, com cinco algarismos: `http://imagem.sian.an.gov.br/acervo/derivadas/BR_RJANRIO_OL/0/RPV/PRJ/05544/BR_RJANRIO_OL_0_RPV_PRJ_05544_d0001de0001.pdf`. Os números seguem a ordem das datas:
+
+| Números | Chegada ao Rio |
+|---|---|
+| 05327 a 05543 | 1895 |
+| 05544 a 05769 | 1896 |
+| 05770 a 06070 | fim de 1896 e 1897 |
+| 06071 a 06340 | janeiro a julho de 1898 |
+
+3. **Leia de trás para a frente.** Comece no dia da entrada no estado e volte, lista por lista. No caso testado, a família estava quatro semanas antes.
+4. **Compare a família inteira.** Nomes, idades e parentesco têm de bater, não só o sobrenome.
+
+Exemplo inventado: Bento Jatobá, 30 anos, entrou no Rio Grande do Sul em 20 de agosto de 1896 com a mulher Rita e uma filha de 5. Procure os três nas listas do Rio de agosto e, depois, de julho.
+
+*Engana* de três jeitos. **Ler em miniatura:** passamos pela página certa, em tamanho pequeno, e anotamos que a família não estava. Amplie, sobretudo na letra do sobrenome. **O sobrenome:** no livro do estado faltava a última letra, e no navio ele estava inteiro. **Os buracos:** não achamos quase nenhuma lista de janeiro a março, maio e agosto de 1895, de fevereiro e março de 1896 e de janeiro a junho de 1897.
+
+A lista prova a chegada, não o nascimento, e a que lemos não dizia a cidade. Abra poucos PDFs por vez, no navegador. Testado em 29/12/2026, com uma família: nomes iguais, e uma idade com um ano de diferença. Dica de [Avila237](https://github.com/Avila237).
+
 ### Espírito Santo: a ficha diz a comuna, e o zero pode ser falso
 O [Projeto Imigrantes](https://imigrantes.es.gov.br/), do Arquivo Público do estado, é grátis e não pede login. Serve quando a família foi para o Espírito Santo e falta saber de que lugar da Europa saiu.
 
