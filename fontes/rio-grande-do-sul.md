@@ -283,7 +283,7 @@ Exemplo inventado: na margem do óbito de Bento Jatobá está "nome retificado p
 
 *Engana* porque nem toda anotação traz o número, e a cópia pode depender de autorização do juiz. O processo pode citar parentes vivos: não divulgue.
 
-Testado em 29/12/2026, com um número antigo: vieram o número novo, a vara, as datas e a situação. O pedido da cópia **ainda não foi feito**, porque o tribunal está em recesso até 06/01/2027. Dica de [Avila237](https://github.com/Avila237).
+Testado em 29/12/2026, com um número antigo: vieram o número novo, a vara, as datas e a situação. A cópia foi pedida à vara no mesmo dia e **ainda não houve resposta**: o tribunal está em recesso até 06/01/2027. Dica de [Avila237](https://github.com/Avila237).
 
 ## Presencial
 
