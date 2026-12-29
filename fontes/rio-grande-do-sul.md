@@ -141,6 +141,33 @@ Exemplo inventado: `+"JATOBÁ" +lote` traz Bento Jatobá, 40 anos, a mulher Rita
 
 *Engana* porque sobrenome igual não basta: compare a mulher, os filhos e as idades. Testado em 28/12/2026: duas famílias já conhecidas voltaram, com chegada em 1887, e o lote de uma delas apareceu também no livro de colonização. Dica de [pauli-cc](https://github.com/pauli-cc), na [issue 92](https://github.com/jotage0410/genealogia-brasil/issues/92).
 
+### Chegada de 1892 a 1909: que livro abrir para Ijuí, Guarani, Guaporé e Jaguari
+Serve para achar a família que veio direto da Europa para as colônias do Noroeste e da Serra, quando falta o navio. Os livros estão em dois filmes do FamilySearch, com conta grátis: o [008019302](https://www.familysearch.org/pt/search/film/008019302) e, para 1896 a 1899, o [008162683](https://www.familysearch.org/pt/search/film/008162683).
+
+1. **Ache o intervalo.** Junte o último registro da família na Europa e o primeiro filho nascido no Rio Grande do Sul.
+2. **Escolha o livro pelo ano.** O item é a parte do filme 008019302 onde ele está:
+
+| Anos | Livro | Item |
+|---|---|---|
+| 1892 a 1896 | C-201, [Hospedaria do Rio Grande](https://www.familysearch.org/pt/search/catalog/1182251) | 12 |
+| 1896 a 1899 | C-344, no outro filme (008162683) | logo depois do C-206, que é o item 14 de lá |
+| 1900 e 1901 | SA-077 | 22 |
+| 1902 | SA-078 | 28 |
+| 1903 e 1904 | C-345 | 14 |
+| 1905 e 1906 | C-346 | 9 |
+| 1907 e 1908 | SA-079 | 26 |
+| 1909 | SA-082, Guarani | 31 |
+
+Os de 1900 em diante vêm desta [ficha do catálogo](https://www.familysearch.org/pt/search/catalog/1148361), que diz as colônias de cada livro.
+
+3. **Tente o sobrenome no filme.** Troque `Sobrenome` neste endereço: `https://www.familysearch.org/pt/search/full-text/results?q.groupName=008019302&q.surname=Sobrenome`. Depois folheie o livro do ano.
+4. **No C-344, vá pela letra.** Ele é dividido pela primeira letra do sobrenome e, dentro da letra, por ano. A linha dá nome, idade, profissão, nacionalidade, o dia da entrada, o vapor, o dia da saída e a colônia.
+5. **Foi para Ijuí?** O museu de lá guarda [378 registros de lotes](https://atom.unijui.edu.br/index.php/documentos-textuais-3) da colônia, até 1912. Peça pelo formulário [Pesquise](https://madp.unijui.edu.br/pesquise/).
+
+Exemplo inventado: Bento Jatobá casou na Itália em 1897 e teve a primeira filha gaúcha em 1901. Comece pela letra J do C-344 e siga para o SA-077, no item 22.
+
+*Engana* a busca por sobrenome: ela pode responder "Faça sua busca novamente", que é erro, e não zero. E a leitura automática não garante a letra de mão. O sobrenome também pode ter perdido a última letra. Testado em 29/12/2026: uma família foi achada no C-344 e lida na imagem, sem a cidade de origem. Do C-201, lemos só 1895. Os outros livros, só vimos na ficha do catálogo, e o pedido ao museu não foi testado. Dica de [Avila237](https://github.com/Avila237).
+
 ### Ijuí e o Noroeste: índices de sobrenomes e jornais do museu
 O Museu Antropológico Diretor Pestana, em Ijuí, guarda fotos, jornais e papéis doados por famílias da região. Serve para saber, sem sair de casa, se há ali algo com o sobrenome procurado.
 
