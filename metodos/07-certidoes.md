@@ -80,3 +80,23 @@ Exemplo inventado: Rita Curió casou em 1931, com 17 anos, e morava com uma tia.
 *Engana* porque o escrivão podia escrever os números por costume, e o cartório pode não ter guardado o processo. Na igreja, a certidão de batismo costuma ser cópia: a data pode não bater com o registro civil.
 
 O que testamos, em 27/12/2026: lemos os números numa certidão de 1955 e comparamos com a lei. O pedido ao cartório **ainda não foi feito**. O processo da igreja foi lido inteiro num caso dos anos 1990: 8 páginas, com o batismo de um, a negativa do outro e a certidão civil completa. Dica de [rodrigoleonessa](https://github.com/rodrigoleonessa), no [PR 65](https://github.com/jotage0410/genealogia-brasil/pull/65).
+
+## O que o cartório escreveu depois
+Dois papéis tardios que podem dizer mais que o registro da época.
+
+**Óbito registrado décadas depois.** Uma morte antiga pode ter ido ao livro muito depois, a pedido de um descendente e às vezes com sentença do juiz. Quem pediu pode ter juntado papéis da família, e o registro pode trazer a **cidade estrangeira de nascimento**, os pais e a correção do nome.
+1. O óbito não aparece perto do ano da morte? Repita a busca sem o ano, ou com o ano do registro bem mais tarde.
+2. Na imagem, separe duas datas: a da morte e a do registro.
+3. Leia até o fim e a margem. Anote quem pediu e se há sentença, com número, juízo e data. O processo pode guardar os documentos usados, e vale perguntar por ele no fórum.
+4. Com a cidade em mãos, procure o nascimento lá. Só esse papel, de época, confirma o lugar e os pais.
+
+**O mesmo casamento em dois livros.** A cópia pode ter o texto igual e a margem vazia, enquanto o original traz as anotações, como o óbito de cada um, com data, livro, folha e número.
+1. A margem está em branco? Veja se o registro diz que é cópia ou transcrição.
+2. Procure o casal no [texto completo](03-familysearch-buscar.md), com os dois nomes. Podem vir dois resultados, de livros diferentes.
+3. Abra os dois e compare data, número e margem. Depois siga a anotação, como no [caminho 115](01-caminhos.md).
+
+Exemplo inventado: Bento Jatobá morreu em 1931, mas o óbito só foi registrado em 1988, a pedido de uma bisneta, e diz em que cidade ele nasceu. Já o casamento da filha, Rita Curió, está em dois livros: num, a margem está vazia; no outro, diz "faleceu em 1970, livro C 5, folha 12".
+
+*Engana* porque quem declarou décadas depois não viu o nascimento: a cidade pode ter saído de uma árvore da família. Vale como pista forte, não como prova de época. A falta de anotação nos dois livros também não diz que a pessoa estava viva.
+
+O que testamos, em 29/12/2026, no FamilySearch: um óbito registrado mais de 50 anos depois, lido na imagem, com a cidade de nascimento no exterior e correções do nome por ordem judicial; e um casamento achado em dois livros, em que só o original tinha as anotações. É um caso de cada. O pedido do processo ao fórum e a busca no lugar de origem **ainda não foram feitos**. Dica de [Avila237](https://github.com/Avila237).
