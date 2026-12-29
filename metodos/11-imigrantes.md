@@ -528,7 +528,39 @@ Muita família italiana casou e batizou os primeiros filhos em Buenos Aires, nos
 
 **Exemplo inventado:** o batismo de Ana Imbuia, em São Paulo, em 1895, diz que a mãe era "natural de Buenos Ayres". Em Buenos Aires está o casamento dos pais, de 1888, com os avós que ficaram na Itália.
 
-**Quando engana:** o índice argentino pode errar o ano (1888 lido como 1880): confira na imagem. O nome pode vir traduzido para o espanhol (Vincenzo vira Vicente). A consulta do Archivo não cobre antes de 1882. Usado em 28/12/2026 numa família italiana: o ano do índice estava errado, e a imagem corrigiu. Na mesma data, a página da consulta do Archivo abriu, mas o servidor da busca não respondeu, nem no navegador. Tente outro dia. Dica de [helommr](https://github.com/helommr), no [PR 165](https://github.com/jotage0410/genealogia-brasil/pull/165).
+**Quando engana:** o índice argentino pode errar o ano (1888 lido como 1880): confira na imagem. O nome pode vir traduzido para o espanhol (Vincenzo vira Vicente). A consulta do Archivo não cobre antes de 1882. Usado em 28/12/2026 numa família italiana: o ano do índice estava errado, e a imagem corrigiu. Na mesma data, o servidor da busca do Archivo não respondeu; no dia seguinte, respondeu. Dica de [helommr](https://github.com/helommr), no [PR 165](https://github.com/jotage0410/genealogia-brasil/pull/165).
+
+### Argentina: quanto vale o zero na lista de desembarque
+Serve para quem procurou a família na [consulta do Archivo General de la Nación](https://www.argentina.gob.ar/interior/archivo-general-de-la-nacion/consulta-de-antecedentes-migratorios) e não achou. Muitos livros de desembarque de Buenos Aires se perderam, e em alguns anos o zero não diz nada.
+
+1. Preencha só o sobrenome e a faixa de anos. A busca aceita um pedaço da palavra: `Imbui` acha Imbuia e Imbuias.
+2. Teste a grafia espanhola: V pode virar B, e LL pode virar L.
+3. A resposta para em 500 nomes e mostra os anos mais recentes. Sobrenome comum? Procure um ano por vez.
+4. Só o nome do navio e o ano também funcionam, e mostram quem veio junto.
+5. Deu zero? Veja na tabela quantos nomes daquele ano se salvaram.
+
+| Ano | Chegaram | Nomes que restam | Parte salva |
+|---|---|---|---|
+| 1882 a 1887 | 384.017 | 375.352 | 98% |
+| 1888 | 129.115 | 56.550 | 44% |
+| 1889 | 218.744 | 44.996 | 21% |
+| 1890 | 77.815 | 60.103 | 77% |
+| 1891 | 28.266 | 13.805 | 49% |
+| 1892 | 39.973 | 34.084 | 85% |
+| 1893 | 52.067 | 11.078 | 21% |
+| 1894 | 54.720 | 186 | menos de 1% |
+| 1895 | 61.226 | 23.181 | 38% |
+| 1896 | 102.673 | 20.706 | 20% |
+| 1897 | 72.978 | 37.953 | 52% |
+| 1898 | 67.130 | 66.345 | 99% |
+
+Os números são do inventário do CEMLA até 1991, na revista [Altreitalie, nº 7](https://www.altreitalie.it/pubblicazioni/rivista/numeri_arretrati/n_7/saggi/le_liste_di_sbarco_degli_immigrati_in_argentina.kl). As porcentagens são conta nossa.
+
+**Teste rápido:** procure no mesmo ano um sobrenome muito comum, como Rossi. Zero também? O ano está vazio.
+
+**Exemplo inventado:** Bento Imbuia teria chegado em 1894, e a busca dá zero. Rossi também dá zero naquele ano. Não anote "não passou pela Argentina": anote "ano sem lista" e procure o casamento na igreja.
+
+*Engana* o homônimo: nas fichas antigas aparece só "italiana", sem a cidade. Sem outro papel, é pista. O buscador do CEMLA parte dos mesmos livros, então não deve preencher os buracos, mas isso não testamos, porque ele pede CAPTCHA. Testado em 29/12/2026, sem login: Rossi, Ferrari e García deram zero em 1894. Dica de [Avila237](https://github.com/Avila237).
 
 ### França: registro civil da Córsega
 Serve quando o papel do Brasil diz "natural da França", mas o sobrenome soa italiano. A Córsega é uma ilha francesa de língua próxima do italiano, e muita família de lá parece italiana pelo nome.
